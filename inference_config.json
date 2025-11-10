@@ -1,0 +1,5 @@
+{
+  "entryScript": "scripts/predict.py",
+  "sourceDirectory": ".",
+  "environment": "polyp-yolov8"
+}

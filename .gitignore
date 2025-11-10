@@ -1,0 +1,48 @@
+# --- Python environments ---
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Datasets & training outputs ---
+runs/
+datasets/
+data/
+*.csv
+*.jsonl
+*.txt
+*.yaml
+*.npz
+*.npy
+
+# --- Model weights / binaries / archives ---
+*.pt
+*.pth
+*.onnx
+*.h5
+*.pkl
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# --- Logs & cache ---
+logs/
+*.log
+*.tmp
+
+# --- IDE / OS files ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Azure / Docker temp files ---
+*.env
+*.bak
+*.swp
+*.pid
+*.sock
